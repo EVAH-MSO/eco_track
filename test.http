@@ -1,0 +1,4 @@
+POST http://localhost/eco_track/process.php
+Content-Type: application/x-www-form-urlencoded
+
+full_name=eva muthoni&student_id=SSE456&action_category=Energy Saving&impact_description=Reduced electricity usage by switching off unused devices
